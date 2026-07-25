@@ -1,0 +1,2 @@
+# otabek
+mening avto elonim
